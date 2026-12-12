@@ -1,684 +1,2863 @@
-Name                         Extension Length
-----                         --------- ------
-defaultfilters.xml           .xml        2617
-finished.wav                 .wav       81088
-filezilla.png                .png         459
-throbber.gif                 .gif         583
-unknown.png                  .png          89
-unknown.png                  .png         184
-unknown.png                  .png         212
-filezilla.png                .png         746
-filezilla.png                .png        7870
-filezilla.png                .png        1132
-theme.xml                    .xml         234
-ascii.png                    .png         308
-auto.png                     .png         396
-binary.png                   .png         298
-bookmark.png                 .png         165
-bookmarks.png                .png         165
-cancel.png                   .png         345
-compare.png                  .png         439
-disconnect.png               .png         342
-download.png                 .png         315
-downloadadd.png              .png         418
-file.png                     .png         316
-filter.png                   .png         331
-find.png                     .png         426
-folder.png                   .png         485
-folderback.png               .png         173
-folderclosed.png             .png         411
-folderup.png                 .png         152
-help.png                     .png         130
-localtreeview.png            .png         323
-lock.png                     .png         287
-logview.png                  .png         247
-processqueue.png             .png         361
-queueview.png                .png         337
-reconnect.png                .png         437
-refresh.png                  .png         245
-remotetreeview.png           .png         405
-server.png                   .png         156
-showhidden.png               .png         290
-sitemanager.png              .png         509
-speedlimits.png              .png         301
-symlink.png                  .png         121
-synchronize.png              .png         312
-upload.png                   .png         304
-uploadadd.png                .png         400
-ascii.png                    .png        1502
-auto.png                     .png        1798
-binary.png                   .png        1436
-bookmark.png                 .png         334
-bookmarks.png                .png         334
-cancel.png                   .png         954
-compare.png                  .png        1177
-disconnect.png               .png        1629
-download.png                 .png        1123
-downloadadd.png              .png        1383
-file.png                     .png         620
-filter.png                   .png         617
-find.png                     .png        1206
-folder.png                   .png        1386
-folderback.png               .png         406
-folderclosed.png             .png        1100
-folderup.png                 .png         407
-help.png                     .png         914
-localtreeview.png            .png        1293
-lock.png                     .png         953
-logview.png                  .png         970
-processqueue.png             .png        2289
-queueview.png                .png        1680
-reconnect.png                .png        1567
-refresh.png                  .png        1422
-remotetreeview.png           .png        1323
-server.png                   .png         767
-showhidden.png               .png        1379
-sitemanager.png              .png        1701
-speedlimits.png              .png        1167
-symlink.png                  .png         188
-synchronize.png              .png        1176
-upload.png                   .png        1106
-uploadadd.png                .png        1391
-ascii.png                    .png        2418
-auto.png                     .png        2733
-binary.png                   .png        2277
-bookmark.png                 .png         648
-bookmarks.png                .png         648
-cancel.png                   .png        1983
-compare.png                  .png        1996
-disconnect.png               .png        2905
-download.png                 .png        2005
-downloadadd.png              .png        2577
-file.png                     .png        1045
-filter.png                   .png         699
-find.png                     .png        2109
-folder.png                   .png        2386
-folderback.png               .png         712
-folderclosed.png             .png        1900
-folderup.png                 .png         732
-help.png                     .png        1621
-localtreeview.png            .png        2260
-lock.png                     .png        1389
-logview.png                  .png        1482
-processqueue.png             .png        4194
-queueview.png                .png        3098
-reconnect.png                .png        2853
-refresh.png                  .png        2529
-remotetreeview.png           .png        2409
-server.png                   .png        1104
-showhidden.png               .png        2340
-sitemanager.png              .png        2527
-speedlimits.png              .png        1984
-symlink.png                  .png         242
-synchronize.png              .png        1915
-upload.png                   .png        1969
-uploadadd.png                .png        2536
-theme.xml                    .xml         217
-ascii.png                    .png         374
-auto.png                     .png         440
-binary.png                   .png         369
-bookmark.png                 .png         268
-cancel.png                   .png         133
-compare.png                  .png          98
-disconnect.png               .png         221
-download.png                 .png         123
-downloadadd.png              .png         148
-file.png                     .png         254
-filter.png                   .png         130
-find.png                     .png         720
-folder.png                   .png         214
-folderclosed.png             .png         199
-localtreeview.png            .png         122
-lock.png                     .png         493
-logview.png                  .png         128
-processqueue.png             .png         141
-queueview.png                .png         117
-reconnect.png                .png         103
-refresh.png                  .png         135
-remotetreeview.png           .png         139
-server.png                   .png         188
-sitemanager.png              .png         226
-speedlimits.png              .png         301
-symlink.png                  .png         103
-synchronize.png              .png         207
-upload.png                   .png         124
-uploadadd.png                .png         179
-theme.xml                    .xml         203
-ascii.png                    .png         275
-auto.png                     .png         495
-binary.png                   .png         270
-bookmark.png                 .png         268
-cancel.png                   .png         298
-compare.png                  .png         302
-disconnect.png               .png         546
-download.png                 .png         123
-downloadadd.png              .png         148
-file.png                     .png         157
-folder.png                   .png         328
-folderback.png               .png         226
-folderclosed.png             .png         245
-folderup.png                 .png         277
-help.png                     .png         360
-localtreeview.png            .png         216
-logview.png                  .png         127
-processqueue.png             .png         174
-queueview.png                .png         286
-reconnect.png                .png         500
-refresh.png                  .png         480
-remotetreeview.png           .png         194
-server.png                   .png         207
-showhidden.png               .png         167
-sitemanager.png              .png         321
-speedlimits.png              .png         155
-synchronize.png              .png         279
-upload.png                   .png         124
-uploadadd.png                .png         179
-theme.xml                    .xml         212
-ascii.png                    .png        9233
-auto.png                     .png        9389
-binary.png                   .png       17611
-bookmark.png                 .png        6177
-bookmarks.png                .png        4325
-cancel.png                   .png        7569
-close.png                    .png        4748
-compare.png                  .png        8222
-disconnect.png               .png        4421
-download.png                 .png        1172
-downloadadd.png              .png        3371
-dropdown.png                 .png         996
-file.png                     .png        2279
-filter.png                   .png        2731
-find.png                     .png        7368
-folder.png                   .png        3163
-folderback.png               .png        6038
-folderclosed.png             .png        2198
-folderup.png                 .png        5994
-help.png                     .png        6442
-leds.png                     .png       71300
-localtreeview.png            .png        3266
-lock.png                     .png        5407
-logview.png                  .png        4550
-processqueue.png             .png        7566
-queueview.png                .png        2303
-reconnect.png                .png        3766
-refresh.png                  .png        9002
-remotetreeview.png           .png        2426
-server.png                   .png        2466
-showhidden.png               .png        7759
-sitemanager.png              .png        3100
-sort_down_dark.png           .png        1325
-sort_down_light.png          .png        1325
-sort_up_dark.png             .png        1418
-sort_up_light.png            .png        1408
-speedlimits.png              .png       12683
-symlink.png                  .png        2681
-synchronize.png              .png        6803
-synctransfer.png             .png        7499
-treeitem_collapsed_dark.png  .png        1307
-treeitem_collapsed_light.png .png        1282
-treeitem_expanded_dark.png   .png        1404
-treeitem_expanded_light.png  .png        1430
-upload.png                   .png        1276
-uploadadd.png                .png        3558
-theme.xml                    .xml         272
-ascii.png                    .png         687
-auto.png                     .png         672
-binary.png                   .png         697
-bookmark.png                 .png         563
-cancel.png                   .png         764
-compare.png                  .png         971
-disconnect.png               .png         689
-download.png                 .png         510
-downloadadd.png              .png         597
-file.png                     .png         281
-filter.png                   .png         651
-folder.png                   .png         627
-folderback.png               .png         718
-folderclosed.png             .png         617
-folderup.png                 .png         698
-help.png                     .png         757
-localtreeview.png            .png         677
-lock.png                     .png         693
-logview.png                  .png         739
-processqueue.png             .png         964
-queueview.png                .png         860
-reconnect.png                .png         605
-refresh.png                  .png         718
-remotetreeview.png           .png         629
-server.png                   .png         491
-showhidden.png               .png         733
-sitemanager.png              .png         896
-speedlimits.png              .png         821
-synchronize.png              .png         749
-upload.png                   .png         449
-uploadadd.png                .png         500
-ascii.png                    .png        1552
-auto.png                     .png        1587
-binary.png                   .png        1791
-bookmark.png                 .png        1427
-cancel.png                   .png        2073
-compare.png                  .png        2612
-disconnect.png               .png        1845
-download.png                 .png        1259
-downloadadd.png              .png        1564
-file.png                     .png         558
-filter.png                   .png        1531
-folder.png                   .png        1540
-folderback.png               .png        1878
-folderclosed.png             .png        1382
-folderup.png                 .png        1876
-help.png                     .png        2017
-localtreeview.png            .png        1774
-lock.png                     .png        1674
-logview.png                  .png        1442
-processqueue.png             .png        2618
-queueview.png                .png        2144
-reconnect.png                .png        1670
-refresh.png                  .png        1976
-remotetreeview.png           .png        1566
-showhidden.png               .png        1945
-sitemanager.png              .png        2036
-speedlimits.png              .png        2305
-synchronize.png              .png        2105
-upload.png                   .png        1056
-uploadadd.png                .png        1265
-ascii.png                    .png        1935
-auto.png                     .png        2024
-binary.png                   .png        2336
-bookmark.png                 .png        2281
-cancel.png                   .png        3196
-compare.png                  .png        3633
-disconnect.png               .png        3154
-download.png                 .png        1519
-downloadadd.png              .png        1901
-file.png                     .png         685
-filter.png                   .png        1896
-folder.png                   .png        2274
-folderback.png               .png        2755
-folderclosed.png             .png        2051
-folderup.png                 .png        2871
-help.png                     .png        3135
-localtreeview.png            .png        2547
-lock.png                     .png        2178
-logview.png                  .png        1806
-processqueue.png             .png        3527
-queueview.png                .png        2929
-reconnect.png                .png        2545
-refresh.png                  .png        3285
-remotetreeview.png           .png        2283
-showhidden.png               .png        2702
-sitemanager.png              .png        2626
-speedlimits.png              .png        3435
-synchronize.png              .png        3150
-upload.png                   .png        1415
-uploadadd.png                .png        1687
-theme.xml                    .xml         235
-ascii.png                    .png         262
-auto.png                     .png         270
-binary.png                   .png         255
-bookmark.png                 .png         275
-bookmarks.png                .png         284
-cancel.png                   .png         196
-compare.png                  .png         156
-disconnect.png               .png         286
-download.png                 .png         131
-downloadadd.png              .png         139
-file.png                     .png         169
-filter.png                   .png         205
-find.png                     .png         465
-folder.png                   .png         337
-folderback.png               .png         108
-folderclosed.png             .png         242
-folderup.png                 .png         127
-help.png                     .png         237
-localtreeview.png            .png         259
-lock.png                     .png         297
-logview.png                  .png         367
-processqueue.png             .png         315
-queueview.png                .png         267
-reconnect.png                .png         318
-refresh.png                  .png         277
-remotetreeview.png           .png         271
-server.png                   .png         253
-showhidden.png               .png         256
-sitemanager.png              .png         578
-speedlimits.png              .png         287
-synchronize.png              .png         414
-upload.png                   .png         126
-uploadadd.png                .png         154
-file.png                     .png         591
-theme.xml                    .xml         298
-ascii.png                    .png         638
-auto.png                     .png         684
-binary.png                   .png         634
-bookmark.png                 .png         318
-cancel.png                   .png         548
-compare.png                  .png         560
-disconnect.png               .png         623
-download.png                 .png         414
-downloadadd.png              .png         571
-file.png                     .png         270
-filter.png                   .png         182
-find.png                     .png         503
-folder.png                   .png         411
-folderclosed.png             .png         340
-help.png                     .png         313
-leds.png                     .png         848
-localtreeview.png            .png         530
-lock.png                     .png         282
-logview.png                  .png         391
-processqueue.png             .png         343
-queueview.png                .png         505
-reconnect.png                .png         643
-refresh.png                  .png         451
-remotetreeview.png           .png         518
-server.png                   .png         453
-sitemanager.png              .png         595
-speedlimits.png              .png         438
-synchronize.png              .png         436
-upload.png                   .png         377
-uploadadd.png                .png         511
-ascii.png                    .png         974
-auto.png                     .png        1140
-binary.png                   .png         937
-bookmark.png                 .png         336
-cancel.png                   .png         615
-compare.png                  .png         726
-disconnect.png               .png         913
-download.png                 .png         299
-downloadadd.png              .png         406
-file.png                     .png         376
-filter.png                   .png         216
-find.png                     .png         785
-folder.png                   .png         493
-folderclosed.png             .png         368
-help.png                     .png         255
-leds.png                     .png        1004
-localtreeview.png            .png         800
-lock.png                     .png         344
-logview.png                  .png         555
-processqueue.png             .png         268
-queueview.png                .png         731
-reconnect.png                .png         949
-refresh.png                  .png         403
-remotetreeview.png           .png         736
-server.png                   .png         653
-sitemanager.png              .png        1038
-speedlimits.png              .png         461
-synchronize.png              .png         525
-upload.png                   .png         273
-uploadadd.png                .png         438
-ascii.png                    .png        1259
-auto.png                     .png        1479
-binary.png                   .png        1237
-bookmark.png                 .png         432
-cancel.png                   .png         858
-compare.png                  .png         919
-disconnect.png               .png        1278
-download.png                 .png         323
-downloadadd.png              .png         517
-file.png                     .png         441
-filter.png                   .png         261
-find.png                     .png        1215
-folder.png                   .png         598
-folderclosed.png             .png         449
-help.png                     .png         331
-leds.png                     .png        1217
-localtreeview.png            .png        1019
-lock.png                     .png         438
-logview.png                  .png         697
-processqueue.png             .png         307
-queueview.png                .png        1034
-reconnect.png                .png        1409
-refresh.png                  .png         515
-remotetreeview.png           .png         951
-server.png                   .png         830
-sitemanager.png              .png        1505
-speedlimits.png              .png         572
-synchronize.png              .png         734
-upload.png                   .png         314
-uploadadd.png                .png         523
-ascii.png                    .png        1686
-auto.png                     .png        2048
-binary.png                   .png        1602
-bookmark.png                 .png         557
-cancel.png                   .png        1187
-compare.png                  .png        1320
-disconnect.png               .png        1974
-download.png                 .png         417
-downloadadd.png              .png         626
-file.png                     .png         553
-filter.png                   .png         352
-find.png                     .png        2043
-folder.png                   .png         837
-folderclosed.png             .png         597
-help.png                     .png         451
-leds.png                     .png        1827
-localtreeview.png            .png        1358
-lock.png                     .png         608
-logview.png                  .png        1033
-processqueue.png             .png         364
-queueview.png                .png        1559
-reconnect.png                .png        2265
-refresh.png                  .png         742
-remotetreeview.png           .png        1450
-server.png                   .png        1161
-sitemanager.png              .png        2337
-speedlimits.png              .png         863
-synchronize.png              .png        1146
-upload.png                   .png         412
-uploadadd.png                .png         711
-theme.xml                    .xml         339
-ascii.png                    .png         431
-auto.png                     .png         408
-binary.png                   .png         243
-bookmark.png                 .png         659
-cancel.png                   .png         643
-compare.png                  .png         870
-disconnect.png               .png         677
-download.png                 .png         527
-downloadadd.png              .png         578
-file.png                     .png         184
-filter.png                   .png         561
-find.png                     .png         720
-folder.png                   .png         549
-folderback.png               .png         608
-folderclosed.png             .png         572
-folderup.png                 .png         738
-help.png                     .png         746
-localtreeview.png            .png         536
-lock.png                     .png         780
-logview.png                  .png         479
-processqueue.png             .png         889
-queueview.png                .png         466
-reconnect.png                .png         720
-refresh.png                  .png         725
-remotetreeview.png           .png         750
-server.png                   .png         408
-showhidden.png               .png         694
-sitemanager.png              .png         743
-speedlimits.png              .png         327
-synchronize.png              .png         729
-upload.png                   .png         438
-uploadadd.png                .png         643
-server.png                   .png         753
-server.png                   .png         992
-ascii.png                    .png        1031
-auto.png                     .png        1258
-binary.png                   .png         665
-bookmark.png                 .png        1675
-cancel.png                   .png        1705
-compare.png                  .png        2531
-disconnect.png               .png        1723
-download.png                 .png        1091
-downloadadd.png              .png        1477
-file.png                     .png         352
-filter.png                   .png        1185
-find.png                     .png        2038
-folder.png                   .png        1351
-folderback.png               .png        1599
-folderclosed.png             .png        1357
-folderup.png                 .png        1903
-help.png                     .png        2486
-localtreeview.png            .png        1218
-lock.png                     .png        1787
-logview.png                  .png        1809
-processqueue.png             .png        2409
-queueview.png                .png        2051
-reconnect.png                .png        1562
-refresh.png                  .png        1959
-remotetreeview.png           .png        2059
-showhidden.png               .png        1858
-sitemanager.png              .png        1687
-speedlimits.png              .png        1371
-synchronize.png              .png        2005
-upload.png                   .png        1386
-uploadadd.png                .png        1734
-ascii.png                    .png        1653
-auto.png                     .png        1618
-binary.png                   .png        1011
-bookmark.png                 .png        2850
-cancel.png                   .png        2732
-compare.png                  .png        4541
-disconnect.png               .png        3079
-download.png                 .png        1778
-downloadadd.png              .png        2541
-file.png                     .png         491
-filter.png                   .png        1595
-find.png                     .png        3635
-folder.png                   .png        2136
-folderback.png               .png        2705
-folderclosed.png             .png        2143
-folderup.png                 .png        3195
-help.png                     .png        4567
-localtreeview.png            .png        1872
-lock.png                     .png        3137
-logview.png                  .png        3020
-processqueue.png             .png        3127
-queueview.png                .png        1780
-reconnect.png                .png        2511
-refresh.png                  .png        3475
-remotetreeview.png           .png        3652
-showhidden.png               .png        3259
-sitemanager.png              .png        2718
-speedlimits.png              .png        2385
-synchronize.png              .png        3383
-upload.png                   .png        2275
-uploadadd.png                .png        3019
-theme.xml                    .xml         208
-ascii.png                    .png         648
-auto.png                     .png         793
-binary.png                   .png         809
-bookmark.png                 .png        1189
-cancel.png                   .png        1103
-compare.png                  .png        1235
-disconnect.png               .png         968
-download.png                 .png         998
-downloadadd.png              .png        1004
-file.png                     .png         374
-filter.png                   .png         795
-find.png                     .png        1367
-folder.png                   .png         557
-folderback.png               .png         485
-folderclosed.png             .png         421
-folderup.png                 .png         504
-help.png                     .png        1387
-localtreeview.png            .png         187
-lock.png                     .png         683
-logview.png                  .png        1077
-processqueue.png             .png         851
-queueview.png                .png         812
-reconnect.png                .png        1009
-refresh.png                  .png        1263
-remotetreeview.png           .png         521
-showhidden.png               .png         720
-sitemanager.png              .png         999
-speedlimits.png              .png        1532
-synchronize.png              .png         216
-upload.png                   .png         651
-uploadadd.png                .png         661
-theme.xml                    .xml         305
-ascii.png                    .png         225
-auto.png                     .png         241
-binary.png                   .png         191
-bookmark.png                 .png         574
-cancel.png                   .png         663
-compare.png                  .png         313
-disconnect.png               .png         293
-download.png                 .png         569
-downloadadd.png              .png         201
-file.png                     .png         191
-filter.png                   .png         332
-find.png                     .png         774
-folder.png                   .png         404
-folderclosed.png             .png         377
-localtreeview.png            .png         378
-lock.png                     .png         341
-logview.png                  .png         519
-processqueue.png             .png         529
-queueview.png                .png         579
-reconnect.png                .png         258
-refresh.png                  .png         726
-remotetreeview.png           .png         444
-server.png                   .png         291
-sitemanager.png              .png         305
-synchronize.png              .png         775
-unknown.png                  .png         762
-upload.png                   .png         582
-uploadadd.png                .png         201
-ascii.png                    .png         463
-auto.png                     .png        2369
-binary.png                   .png         705
-bookmark.png                 .png        1416
-cancel.png                   .png        1736
-compare.png                  .png         897
-disconnect.png               .png        1122
-download.png                 .png        1100
-downloadadd.png              .png         508
-file.png                     .png         463
-filter.png                   .png         717
-find.png                     .png        2003
-folder.png                   .png        1301
-folderclosed.png             .png         920
-localtreeview.png            .png        1139
-lock.png                     .png         756
-logview.png                  .png        1769
-processqueue.png             .png         851
-queueview.png                .png        1367
-reconnect.png                .png        1037
-refresh.png                  .png        1911
-remotetreeview.png           .png        1281
-server.png                   .png         455
-sitemanager.png              .png        1243
-synchronize.png              .png        2059
-unknown.png                  .png        2045
-upload.png                   .png        1126
-uploadadd.png                .png         508
-ascii.png                    .png         709
-auto.png                     .png        3958
-binary.png                   .png        1143
-bookmark.png                 .png        2183
-cancel.png                   .png        2737
-compare.png                  .png        1328
-disconnect.png               .png        2739
-download.png                 .png        1801
-downloadadd.png              .png         652
-file.png                     .png         709
-filter.png                   .png        1285
-find.png                     .png        3565
-folder.png                   .png        2011
-folderclosed.png             .png        1437
-localtreeview.png            .png        1832
-lock.png                     .png        1323
-logview.png                  .png        3078
-processqueue.png             .png        1390
-queueview.png                .png        2263
-reconnect.png                .png        3129
-refresh.png                  .png        3213
-remotetreeview.png           .png        1947
-server.png                   .png         680
-sitemanager.png              .png        3173
-synchronize.png              .png        3700
-unknown.png                  .png        3235
-upload.png                   .png        1843
-uploadadd.png                .png         652
+========== D:\NovaHost\engine.go ==========
+package main
+
+import (
+        "context"
+        "crypto/tls"
+        "encoding/json"
+        "fmt"
+        "mime"
+        "net"
+        "net/http"
+        "os"
+        "path"
+        "path/filepath"
+        "strings"
+        "sync"
+        "time"
+)
+
+func writeNovaHost404(w http.ResponseWriter, r *http.Request) {
+        w.Header().Set("Content-Type", "text/html; charset=utf-8")
+        w.WriteHeader(http.StatusNotFound)
+
+        _, _ = fmt.Fprint(w, `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 Not Found - NovaHost</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9;color:#303846;font-family:Arial,Helvetica,sans-serif}
+main{max-width:760px;margin:12vh auto;padding:48px 40px;background:#fff;border:1px solid #e1e5eb}
+h1{font-size:30px;font-weight:500;margin:0 0 24px}
+p{font-size:15px;line-height:1.7;color:#586273}
+.code{font-size:64px;font-weight:700;color:#e11d48;margin-bottom:12px}
+footer{margin-top:38px;padding-top:18px;border-top:1px solid #e5e7eb;font-size:13px;color:#7b8492}
+@media(max-width:600px){main{margin:6vh 16px;padding:30px 22px}.code{font-size:48px}}
+</style>
+</head>
+<body>
+<main>
+<div class="code">404</div>
+<h1>Not Found</h1>
+<p>The requested URL was not found on this server.</p>
+<footer>NovaHost Engine Web Server</footer>
+</main>
+</body>
+</html>`)
+}
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        opMu          sync.Mutex
+        mu            sync.Mutex
+        server        *http.Server
+        listener      net.Listener
+        httpsServer   *http.Server
+        httpsListener net.Listener
+        php           *PHPProcessManager
+        running       bool
+        startedAt     time.Time
+        lastError     string
+        config        EngineConfig
+        virtualHosts  *VirtualHostsStore
+        redis         *RedisService
+}
+
+func (e *EngineService) Start() EngineStatus {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        cfg, root, err := loadEngineConfig()
+        if err != nil {
+                e.lastError = err.Error()
+                return e.statusLocked()
+        }
+
+        virtualHostsConfig, err := loadVirtualHostsConfig()
+        if err != nil {
+                e.lastError = fmt.Sprintf("Virtual Hosts configuration failed: %v", err)
+                return e.statusLocked()
+        }
+
+        virtualHostsStore := &VirtualHostsStore{}
+        virtualHostsStore.Set(virtualHostsConfig)
+        sslCfg, err := loadSSLConfig(root, cfg.Server.Port)
+        if err != nil {
+                e.lastError = fmt.Sprintf("SSL configuration failed: %v", err)
+                return e.statusLocked()
+        }
+
+        address := net.JoinHostPort(
+                cfg.Server.Address,
+                fmt.Sprint(cfg.Server.Port),
+        )
+
+        httpListener, err := net.Listen("tcp", address)
+        if err != nil {
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        var httpsListener net.Listener
+
+        if sslCfg.Enabled {
+                httpsAddress := net.JoinHostPort(
+                        sslCfg.ListenAddress,
+                        fmt.Sprint(sslCfg.ListenPort),
+                )
+
+                httpsListener, err = net.Listen("tcp", httpsAddress)
+                if err != nil {
+                        _ = httpListener.Close()
+                        e.lastError = fmt.Sprintf("Cannot listen on HTTPS address %s: %v", httpsAddress, err)
+                        return e.statusLocked()
+                }
+        }
+
+        closeListeners := func() {
+                _ = httpListener.Close()
+                if httpsListener != nil {
+                        _ = httpsListener.Close()
+                }
+        }
+
+        var phpManager *PHPProcessManager
+
+        if cfg.PHP.Enabled {
+                host, _, splitErr := net.SplitHostPort(cfg.PHP.ListenAddress)
+                if splitErr != nil {
+                        closeListeners()
+                        e.lastError = fmt.Sprintf("Invalid PHP FastCGI address: %v", splitErr)
+                        return e.statusLocked()
+                }
+
+                ip := net.ParseIP(host)
+                if ip == nil || !ip.IsLoopback() {
+                        closeListeners()
+                        e.lastError = "PHP FastCGI must listen on a loopback IP address"
+                        return e.statusLocked()
+                }
+
+                phpManager = &PHPProcessManager{}
+
+                logPath := ""
+                if cfg.Logging.ErrorLog != "" {
+                        logPath = filepath.Join(
+                                filepath.Dir(cfg.Logging.ErrorLog),
+                                "php-error.log",
+                        )
+                }
+
+                if err := phpManager.Start(
+                        cfg.PHP.CGIPath,
+                        cfg.PHP.ListenAddress,
+                        logPath,
+                ); err != nil {
+                        _ = phpManager.Stop()
+                        closeListeners()
+                        e.lastError = fmt.Sprintf("PHP startup failed: %v", err)
+                        return e.statusLocked()
+                }
+        }
+        handler := newRequestLoggingHandler(newEngineHandler(cfg, phpManager, virtualHostsStore, e.redis), cfg.Logging.AccessLog, cfg.Logging.ErrorLog)
+
+        server := &http.Server{
+                Handler:           handler,
+                ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+        }
+
+        var httpsServer *http.Server
+
+        if sslCfg.Enabled {
+                httpsServer = &http.Server{
+                        Handler:           handler,
+                        ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+                }
+        }
+
+        e.config = cfg
+        e.virtualHosts = virtualHostsStore
+        e.php = phpManager
+        e.server = server
+        e.listener = httpListener
+        e.httpsServer = httpsServer
+        e.httpsListener = httpsListener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                serveErr := server.Serve(httpListener)
+                if serveErr != nil && serveErr != http.ErrServerClosed {
+                        e.handleServeError(server, "HTTP", serveErr)
+                }
+        }()
+
+        if httpsServer != nil {
+                tlsListener := tls.NewListener(httpsListener, sslCfg.tlsConfig())
+
+                go func() {
+                        serveErr := httpsServer.Serve(tlsListener)
+                        if serveErr != nil && serveErr != http.ErrServerClosed {
+                                e.handleServeError(httpsServer, "HTTPS", serveErr)
+                        }
+                }()
+        }
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        return e.stopServers("", nil)
+}
+
+func (e *EngineService) handleServeError(
+        server *http.Server,
+        protocol string,
+        serveErr error,
+) {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        e.mu.Lock()
+        active := e.server == server || e.httpsServer == server
+        e.mu.Unlock()
+
+        if !active {
+                return
+        }
+
+        e.stopServers(protocol, serveErr)
+}
+
+func (e *EngineService) stopServers(
+        protocol string,
+        serveErr error,
+) EngineStatus {
+        e.mu.Lock()
+
+        httpServer := e.server
+        httpsServer := e.httpsServer
+        httpListener := e.listener
+        httpsListener := e.httpsListener
+        php := e.php
+
+        hadRuntime := httpServer != nil ||
+                httpsServer != nil ||
+                httpListener != nil ||
+                httpsListener != nil ||
+                php != nil
+        e.server = nil
+        e.listener = nil
+        e.httpsServer = nil
+        e.httpsListener = nil
+        e.php = nil
+        e.running = false
+
+        e.mu.Unlock()
+
+        ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+
+        var shutdownErrors []string
+
+        servers := []*http.Server{httpServer, httpsServer}
+
+        for _, server := range servers {
+                if server == nil {
+                        continue
+                }
+
+                if err := server.Shutdown(ctx); err != nil {
+                        _ = server.Close()
+                        shutdownErrors = append(shutdownErrors, err.Error())
+                }
+        }
+
+        cancel()
+
+        if httpServer == nil && httpListener != nil {
+                _ = httpListener.Close()
+        }
+
+        if httpsServer == nil && httpsListener != nil {
+                _ = httpsListener.Close()
+        }
+
+        var phpErr error
+        if php != nil {
+                phpErr = php.Stop()
+        }
+
+        var messages []string
+
+        if serveErr != nil {
+                messages = append(
+                        messages,
+                        fmt.Sprintf("%s server stopped unexpectedly: %v", protocol, serveErr),
+                )
+        }
+
+        messages = append(messages, shutdownErrors...)
+
+        if phpErr != nil {
+                messages = append(
+                        messages,
+                        fmt.Sprintf("PHP shutdown failed: %v", phpErr),
+                )
+        }
+
+        e.mu.Lock()
+
+        if len(messages) > 0 {
+                e.lastError = strings.Join(messages, "; ")
+        } else if hadRuntime {
+                e.lastError = ""
+        }
+
+        status := e.statusLocked()
+
+        e.mu.Unlock()
+
+        return status
+}
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        address := "127.0.0.1"
+        port := 8080
+        root := ""
+
+        if e.config.Server.Address != "" {
+                address = e.config.Server.Address
+        }
+
+        if e.config.Server.Port > 0 {
+                port = e.config.Server.Port
+        }
+
+        if e.config.Web.DocumentRoot != "" {
+                root = e.config.Web.DocumentRoot
+        }
+
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: address,
+                Port:    port,
+                URL:     fmt.Sprintf("http://%s:%d", address, port),
+                Root:    root,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+var engineLogMu sync.Mutex
+
+type engineLogResponseWriter struct {
+        http.ResponseWriter
+        status int
+        size   int
+}
+
+func (w *engineLogResponseWriter) WriteHeader(status int) {
+        if w.status != 0 {
+                return
+        }
+        w.status = status
+        w.ResponseWriter.WriteHeader(status)
+}
+
+func (w *engineLogResponseWriter) Write(data []byte) (int, error) {
+        if w.status == 0 {
+                w.WriteHeader(http.StatusOK)
+        }
+        n, err := w.ResponseWriter.Write(data)
+        w.size += n
+        return n, err
+}
+
+func (w *engineLogResponseWriter) Unwrap() http.ResponseWriter {
+        return w.ResponseWriter
+}
+
+func appendEngineLog(filePath, entry string) {
+        if filePath == "" {
+                return
+        }
+
+        engineLogMu.Lock()
+        defer engineLogMu.Unlock()
+
+        if err := os.MkdirAll(filepath.Dir(filePath), 0755); err != nil {
+                return
+        }
+
+        file, err := os.OpenFile(filePath, os.O_CREATE|os.O_APPEND|os.O_WRONLY, 0644)
+        if err != nil {
+                return
+        }
+        defer file.Close()
+
+        _, _ = fmt.Fprintln(file, entry)
+}
+
+func newRequestLoggingHandler(handler http.Handler, accessLog, errorLog string) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                started := time.Now()
+                tracked := &engineLogResponseWriter{ResponseWriter: w}
+
+                handler.ServeHTTP(tracked, r)
+
+                status := tracked.status
+                if status == 0 {
+                        status = http.StatusOK
+                }
+
+                remoteIP := r.RemoteAddr
+                if host, _, err := net.SplitHostPort(remoteIP); err == nil {
+                        remoteIP = host
+                }
+
+                timestamp := started.Format("02/Jan/2006:15:04:05 -0700")
+                duration := time.Since(started)
+
+                entry := fmt.Sprintf(
+                        "%s - - [%s] %q %d %d %s",
+                        remoteIP,
+                        timestamp,
+                        r.Method+" "+r.URL.RequestURI()+" "+r.Proto,
+                        status,
+                        tracked.size,
+                        duration,
+                )
+
+                appendEngineLog(accessLog, entry)
+
+                if status >= 400 {
+                        appendEngineLog(errorLog, fmt.Sprintf(
+                                "[%s] %s host=%s method=%s path=%s status=%d",
+                                time.Now().Format(time.RFC3339),
+                                remoteIP,
+                                r.Host,
+                                r.Method,
+                                r.URL.RequestURI(),
+                                status,
+                        ))
+                }
+        })
+}
+func normalizeRequestHost(host string) string {
+        host = strings.TrimSpace(host)
+
+        if parsedHost, _, err := net.SplitHostPort(host); err == nil {
+                host = parsedHost
+        } else if strings.HasPrefix(host, "[") && strings.HasSuffix(host, "]") {
+                host = strings.Trim(host, "[]")
+        }
+
+        return strings.TrimSuffix(strings.ToLower(strings.TrimSpace(host)), ".")
+}
+
+func loadPhpMyAdminPublicRoot() (string, error) {
+        root, err := findNovaHostRoot()
+        if err != nil {
+                return "", fmt.Errorf("failed to locate NovaHost root: %w", err)
+        }
+
+        configPath := filepath.Join(root, "conf", "runtime-paths.txt")
+        data, err := os.ReadFile(configPath)
+        if err != nil {
+                return "", fmt.Errorf("failed to read runtime-paths.txt: %w", err)
+        }
+
+        var installRoot string
+        for _, line := range strings.Split(string(data), "\n") {
+                line = strings.TrimSpace(line)
+                if line == "" || strings.HasPrefix(line, "#") {
+                        continue
+                }
+
+                key, value, ok := strings.Cut(line, "=")
+                if ok && strings.EqualFold(strings.TrimSpace(key), "PHPMYADMIN_HOME") {
+                        installRoot = strings.Trim(strings.TrimSpace(value), "\"")
+                        break
+                }
+        }
+
+        if installRoot == "" {
+                return "", fmt.Errorf("PHPMYADMIN_HOME is missing from runtime-paths.txt")
+        }
+
+        publicRoot, err := filepath.Abs(filepath.Join(installRoot, "public"))
+        if err != nil {
+                return "", err
+        }
+
+        publicRoot, err = filepath.EvalSymlinks(publicRoot)
+        if err != nil {
+                return "", fmt.Errorf("phpMyAdmin public directory is unavailable: %w", err)
+        }
+
+        info, err := os.Stat(publicRoot)
+        if err != nil || !info.IsDir() {
+                return "", fmt.Errorf("phpMyAdmin public path is not a directory")
+        }
+
+        indexPath, err := filepath.EvalSymlinks(filepath.Join(publicRoot, "index.php"))
+        if err != nil || !isInsideRoot(publicRoot, indexPath) {
+                return "", fmt.Errorf("phpMyAdmin public index.php is unavailable")
+        }
+
+        return publicRoot, nil
+}
+func newEngineHandler(cfg EngineConfig, php *PHPProcessManager, virtualHosts *VirtualHostsStore, redisService *RedisService) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                if r.Method != http.MethodGet &&
+                        r.Method != http.MethodHead &&
+                        r.Method != http.MethodPost {
+
+                        w.Header().Set("Allow", "GET, HEAD, POST")
+                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                if r.URL.Path == "/api/redis" || strings.HasPrefix(r.URL.Path, "/api/redis/") {
+                        host := normalizeRequestHost(r.Host)
+                        remoteHost, _, splitErr := net.SplitHostPort(r.RemoteAddr)
+                        remoteIP := net.ParseIP(remoteHost)
+
+                        if splitErr != nil || remoteIP == nil || !remoteIP.IsLoopback() ||
+                                (host != "localhost" && host != "127.0.0.1" && host != "::1") {
+                                http.Error(w, "Redis Admin API is restricted to local access", http.StatusForbidden)
+                                return
+                        }
+                        if r.URL.Path == "/api/redis/command" {
+                                if r.Method != http.MethodPost {
+                                        w.Header().Set("Allow", "POST")
+                                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                                        return
+                                }
+                        } else if r.Method != http.MethodGet && r.Method != http.MethodHead {
+                                w.Header().Set("Allow", "GET, HEAD")
+                                http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                                return
+                        }
+
+                        if redisService == nil {
+                                http.Error(w, "Redis service unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        w.Header().Set("Content-Type", "application/json; charset=utf-8")
+                        w.Header().Set("Cache-Control", "no-store")
+
+                        switch r.URL.Path {
+                        case "/api/redis/status":
+                                status := redisService.Status()
+                                keyCount, usedMemory, uptime, running := redisService.AdminStats()
+
+                                _ = json.NewEncoder(w).Encode(map[string]interface{}{
+                                        "running":    status.Running && running,
+                                        "address":    status.Address,
+                                        "port":       status.Port,
+                                        "keyCount":   keyCount,
+                                        "usedMemory": usedMemory,
+                                        "uptime":     uptime,
+                                        "error":      status.Error,
+                                })
+                                return
+
+                        case "/api/redis/keys":
+                                keys, running := redisService.AdminKeys()
+                                if !running {
+                                        http.Error(w, "Redis is not running", http.StatusServiceUnavailable)
+                                        return
+                                }
+
+                                _ = json.NewEncoder(w).Encode(map[string]interface{}{
+                                        "keys": keys,
+                                })
+                                return
+
+                        case "/api/redis/clients":
+                                clients, running := redisService.AdminClients()
+                                if !running {
+                                        http.Error(w, "Redis is not running", http.StatusServiceUnavailable)
+                                        return
+                                }
+
+                                _ = json.NewEncoder(w).Encode(map[string]interface{}{
+                                        "clients": clients,
+                                        "count":   len(clients),
+                                })
+                                return
+                        case "/api/redis/key":
+                                key := r.URL.Query().Get("name")
+                                if key == "" {
+                                        http.Error(w, "Missing key name", http.StatusBadRequest)
+                                        return
+                                }
+
+                                keyType, exists, running := redisService.AdminType(key)
+                                if !running {
+                                        http.Error(w, "Redis is not running", http.StatusServiceUnavailable)
+                                        return
+                                }
+                                if !exists {
+                                        http.Error(w, "Key not found", http.StatusNotFound)
+                                        return
+                                }
+
+                                ttl, _ := redisService.AdminTTL(key)
+                                response := map[string]interface{}{
+                                        "key":  key,
+                                        "type": keyType,
+                                        "ttl":  ttl,
+                                }
+
+                                switch keyType {
+                                case "string":
+                                        value, found, _ := redisService.AdminGet(key)
+                                        if !found {
+                                                http.Error(w, "Key not found", http.StatusNotFound)
+                                                return
+                                        }
+                                        response["value"] = value
+
+                                case "hash":
+                                        fields, active, err := redisService.AdminHGetAll(key)
+                                        if !active {
+                                                http.Error(w, "Redis is not running", http.StatusServiceUnavailable)
+                                                return
+                                        }
+                                        if err != nil {
+                                                http.Error(w, err.Error(), http.StatusInternalServerError)
+                                                return
+                                        }
+                                        response["fields"] = fields
+                                }
+
+                                _ = json.NewEncoder(w).Encode(response)
+                                return
+                        case "/api/redis/command":
+                                var request struct {
+                                        Args []string `json:"args"`
+                                }
+
+                                r.Body = http.MaxBytesReader(w, r.Body, 1<<20)
+                                decoder := json.NewDecoder(r.Body)
+                                if err := decoder.Decode(&request); err != nil {
+                                        http.Error(w, "Invalid command request: "+err.Error(), http.StatusBadRequest)
+                                        return
+                                }
+
+                                if len(request.Args) == 0 {
+                                        http.Error(w, "Command arguments are required", http.StatusBadRequest)
+                                        return
+                                }
+
+                                result, running, err := redisService.AdminExecute(request.Args)
+                                if !running {
+                                        http.Error(w, "Redis is not running", http.StatusServiceUnavailable)
+                                        return
+                                }
+                                if err != nil {
+                                        w.WriteHeader(http.StatusBadRequest)
+                                        _ = json.NewEncoder(w).Encode(map[string]string{"error": err.Error()})
+                                        return
+                                }
+
+                                _ = json.NewEncoder(w).Encode(map[string]string{"result": result})
+                                return
+
+                        default:
+                                writeNovaHost404(w, r)
+                                return
+                        }
+                }
+                isPhpMyAdmin := r.URL.Path == "/phpmyadmin" || strings.HasPrefix(r.URL.Path, "/phpmyadmin/")
+                if isPhpMyAdmin {
+                        host := normalizeRequestHost(r.Host)
+                        if host != "localhost" && host != "127.0.0.1" {
+                                http.Error(w, "phpMyAdmin is restricted to local access", http.StatusForbidden)
+                                return
+                        }
+                }
+                if r.URL.Path == "/phpmyadmin" {
+                        target := *r.URL
+                        target.Path = "/phpmyadmin/"
+                        http.Redirect(w, r, target.String(), http.StatusPermanentRedirect)
+                        return
+                }
+
+                rootPath := cfg.Web.DocumentRoot
+                defaultDocuments := cfg.Web.DefaultDocuments
+                phpEnabled := cfg.PHP.Enabled
+
+                requestHost := normalizeRequestHost(r.Host)
+                isVirtualHost := false
+                var err error
+
+                if isPhpMyAdmin {
+                        rootPath, err = loadPhpMyAdminPublicRoot()
+                        if err != nil {
+                                http.Error(w, "phpMyAdmin is unavailable: "+err.Error(), http.StatusServiceUnavailable)
+                                return
+                        }
+                        defaultDocuments = []string{"index.php"}
+                } else if virtualHosts != nil {
+                        if host, found := virtualHosts.Find(requestHost); found && host.Enabled {
+                                isVirtualHost = true
+                                rootPath = host.DocumentRoot
+                                defaultDocuments = host.DefaultDocuments
+                                phpEnabled = phpEnabled && host.PHPEnabled
+                        }
+                }
+
+                root, err := filepath.EvalSymlinks(rootPath)
+                if err != nil {
+                        http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+                        return
+                }
+
+                if r.URL.Path == "/" && !isVirtualHost && (requestHost == "localhost" || requestHost == "127.0.0.1") {
+                        r.URL.Path = "/dashboard/"
+                }
+                cleanURL := path.Clean("/" + r.URL.Path)
+                relativeURL := strings.TrimPrefix(cleanURL, "/")
+                if isPhpMyAdmin {
+                        relativeURL = strings.TrimPrefix(cleanURL, "/phpmyadmin")
+                        relativeURL = strings.TrimPrefix(relativeURL, "/")
+                }
+                candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+                candidate, err = filepath.Abs(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        writeNovaHost404(w, r)
+                        return
+                }
+
+                candidate, err = filepath.EvalSymlinks(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        writeNovaHost404(w, r)
+                        return
+                }
+
+                info, err := os.Stat(candidate)
+                if err != nil {
+                        writeNovaHost404(w, r)
+                        return
+                }
+
+                if info.IsDir() {
+                        if !strings.HasSuffix(r.URL.Path, "/") {
+                                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                                return
+                        }
+
+                        found := false
+
+                        for _, name := range defaultDocuments {
+                                if name == "" || filepath.Base(name) != name {
+                                        continue
+                                }
+
+                                indexPath := filepath.Join(candidate, name)
+                                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                                        continue
+                                }
+
+                                indexInfo, statErr := os.Stat(resolvedIndex)
+                                if statErr != nil || indexInfo.IsDir() {
+                                        continue
+                                }
+
+                                candidate = resolvedIndex
+                                info = indexInfo
+                                found = true
+                                break
+                        }
+
+                        if !found {
+                                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                                return
+                        }
+                }
+
+                if strings.EqualFold(filepath.Ext(candidate), ".php") {
+                        if !phpEnabled || php == nil || !php.IsRunning() {
+                                http.Error(w, "PHP FastCGI is unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        if err := php.Execute(
+                                w,
+                                r,
+                                candidate,
+                                root,
+                                "NovaHost",
+                        ); err != nil {
+                                http.Error(
+                                        w,
+                                        "PHP execution failed: "+err.Error(),
+                                        http.StatusBadGateway,
+                                )
+                        }
+                        return
+                }
+
+                if r.Method == http.MethodPost {
+                        w.Header().Set("Allow", "GET, HEAD")
+                        http.Error(w, "Method not allowed for static files", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                file, err := os.Open(candidate)
+                if err != nil {
+                        writeNovaHost404(w, r)
+                        return
+                }
+                defer file.Close()
+
+                if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+                        w.Header().Set("Content-Type", contentType)
+                }
+
+                http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+        })
+}
+
+
+========== D:\NovaHost\backup\Before_HTTPS_Engine_Integration_20261130_005116\engine.go ==========
+package main
+
+import (
+        "context"
+        "fmt"
+        "mime"
+        "net"
+        "net/http"
+        "os"
+        "path"
+        "path/filepath"
+        "strings"
+        "sync"
+        "time"
+)
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        mu        sync.Mutex
+        server    *http.Server
+        listener  net.Listener
+        php       *PHPProcessManager
+        running   bool
+        startedAt time.Time
+        lastError string
+        config    EngineConfig
+}
+
+func (e *EngineService) Start() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        cfg, _, err := loadEngineConfig()
+        if err != nil {
+                e.lastError = err.Error()
+                return e.statusLocked()
+        }
+
+        var phpManager *PHPProcessManager
+
+        if cfg.PHP.Enabled {
+                host, _, splitErr := net.SplitHostPort(cfg.PHP.ListenAddress)
+                if splitErr != nil {
+                        e.lastError = fmt.Sprintf("Invalid PHP FastCGI address: %v", splitErr)
+                        return e.statusLocked()
+                }
+
+                ip := net.ParseIP(host)
+                if ip == nil || !ip.IsLoopback() {
+                        e.lastError = "PHP FastCGI must listen on a loopback IP address"
+                        return e.statusLocked()
+                }
+
+                phpManager = &PHPProcessManager{}
+
+                logPath := ""
+                if cfg.Logging.ErrorLog != "" {
+                        logPath = filepath.Join(
+                                filepath.Dir(cfg.Logging.ErrorLog),
+                                "php-error.log",
+                        )
+                }
+
+                if err := phpManager.Start(
+                        cfg.PHP.CGIPath,
+                        cfg.PHP.ListenAddress,
+                        logPath,
+                ); err != nil {
+                        e.lastError = fmt.Sprintf("PHP startup failed: %v", err)
+                        return e.statusLocked()
+                }
+        }
+
+        address := net.JoinHostPort(
+                cfg.Server.Address,
+                fmt.Sprint(cfg.Server.Port),
+        )
+
+        listener, err := net.Listen("tcp", address)
+        if err != nil {
+                if phpManager != nil {
+                        _ = phpManager.Stop()
+                }
+
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        e.config = cfg
+        e.php = phpManager
+
+        server := &http.Server{
+                Handler:           newEngineHandler(cfg, phpManager),
+                ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+        }
+
+        e.server = server
+        e.listener = listener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                serveErr := server.Serve(listener)
+
+                e.mu.Lock()
+
+                if e.server == server {
+                        e.running = false
+                        e.server = nil
+                        e.listener = nil
+
+                        php := e.php
+                        e.php = nil
+
+                        if serveErr != nil && serveErr != http.ErrServerClosed {
+                                e.lastError = serveErr.Error()
+                        }
+
+                        e.mu.Unlock()
+
+                        if serveErr != http.ErrServerClosed && php != nil {
+                                _ = php.Stop()
+                        }
+                        return
+                }
+
+                e.mu.Unlock()
+        }()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.mu.Lock()
+
+        server := e.server
+        php := e.php
+
+        if server == nil {
+                e.running = false
+                e.php = nil
+                status := e.statusLocked()
+                e.mu.Unlock()
+
+                if php != nil {
+                        if err := php.Stop(); err != nil {
+                                status.Error = err.Error()
+                        }
+                }
+
+                return status
+        }
+
+        e.mu.Unlock()
+
+        ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+        shutdownErr := server.Shutdown(ctx)
+        cancel()
+
+        if shutdownErr != nil {
+                _ = server.Close()
+        }
+
+        e.mu.Lock()
+
+        if e.server == server {
+                e.running = false
+                e.server = nil
+                e.listener = nil
+        }
+
+        if e.php == php {
+                e.php = nil
+        }
+
+        if shutdownErr != nil {
+                e.lastError = fmt.Sprintf("Shutdown failed: %v", shutdownErr)
+        } else {
+                e.lastError = ""
+        }
+
+        status := e.statusLocked()
+        e.mu.Unlock()
+
+        if php != nil {
+                if err := php.Stop(); err != nil {
+                        status.Error = fmt.Sprintf("PHP shutdown failed: %v", err)
+                }
+        }
+
+        return status
+}
+
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        address := "127.0.0.1"
+        port := 8080
+        root := ""
+
+        if e.config.Server.Address != "" {
+                address = e.config.Server.Address
+        }
+
+        if e.config.Server.Port > 0 {
+                port = e.config.Server.Port
+        }
+
+        if e.config.Web.DocumentRoot != "" {
+                root = e.config.Web.DocumentRoot
+        }
+
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: address,
+                Port:    port,
+                URL:     fmt.Sprintf("http://%s:%d", address, port),
+                Root:    root,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+func newEngineHandler(cfg EngineConfig, php *PHPProcessManager) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                if r.Method != http.MethodGet &&
+                        r.Method != http.MethodHead &&
+                        r.Method != http.MethodPost {
+
+                        w.Header().Set("Allow", "GET, HEAD, POST")
+                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                root, err := filepath.EvalSymlinks(cfg.Web.DocumentRoot)
+                if err != nil {
+                        http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+                        return
+                }
+
+                cleanURL := path.Clean("/" + r.URL.Path)
+                relativeURL := strings.TrimPrefix(cleanURL, "/")
+                candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+                candidate, err = filepath.Abs(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                candidate, err = filepath.EvalSymlinks(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                info, err := os.Stat(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                if info.IsDir() {
+                        if !strings.HasSuffix(r.URL.Path, "/") {
+                                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                                return
+                        }
+
+                        found := false
+
+                        for _, name := range cfg.Web.DefaultDocuments {
+                                if name == "" || filepath.Base(name) != name {
+                                        continue
+                                }
+
+                                indexPath := filepath.Join(candidate, name)
+                                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                                        continue
+                                }
+
+                                indexInfo, statErr := os.Stat(resolvedIndex)
+                                if statErr != nil || indexInfo.IsDir() {
+                                        continue
+                                }
+
+                                candidate = resolvedIndex
+                                info = indexInfo
+                                found = true
+                                break
+                        }
+
+                        if !found {
+                                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                                return
+                        }
+                }
+
+                if strings.EqualFold(filepath.Ext(candidate), ".php") {
+                        if !cfg.PHP.Enabled || php == nil || !php.IsRunning() {
+                                http.Error(w, "PHP FastCGI is unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        if err := php.Execute(
+                                w,
+                                r,
+                                candidate,
+                                root,
+                                "NovaHost Web Engine",
+                        ); err != nil {
+                                http.Error(
+                                        w,
+                                        "PHP execution failed: "+err.Error(),
+                                        http.StatusBadGateway,
+                                )
+                        }
+                        return
+                }
+
+                if r.Method == http.MethodPost {
+                        w.Header().Set("Allow", "GET, HEAD")
+                        http.Error(w, "Method not allowed for static files", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                file, err := os.Open(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+                defer file.Close()
+
+                if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+                        w.Header().Set("Content-Type", contentType)
+                }
+
+                http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+        })
+}
+
+
+========== D:\NovaHost\backup\Before_HTTPS_Integration_20261129_225136\engine.go ==========
+package main
+
+import (
+        "context"
+        "fmt"
+        "mime"
+        "net"
+        "net/http"
+        "os"
+        "path"
+        "path/filepath"
+        "strings"
+        "sync"
+        "time"
+)
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        mu        sync.Mutex
+        server    *http.Server
+        listener  net.Listener
+        php       *PHPProcessManager
+        running   bool
+        startedAt time.Time
+        lastError string
+        config    EngineConfig
+}
+
+func (e *EngineService) Start() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        cfg, _, err := loadEngineConfig()
+        if err != nil {
+                e.lastError = err.Error()
+                return e.statusLocked()
+        }
+
+        var phpManager *PHPProcessManager
+
+        if cfg.PHP.Enabled {
+                host, _, splitErr := net.SplitHostPort(cfg.PHP.ListenAddress)
+                if splitErr != nil {
+                        e.lastError = fmt.Sprintf("Invalid PHP FastCGI address: %v", splitErr)
+                        return e.statusLocked()
+                }
+
+                ip := net.ParseIP(host)
+                if ip == nil || !ip.IsLoopback() {
+                        e.lastError = "PHP FastCGI must listen on a loopback IP address"
+                        return e.statusLocked()
+                }
+
+                phpManager = &PHPProcessManager{}
+
+                logPath := ""
+                if cfg.Logging.ErrorLog != "" {
+                        logPath = filepath.Join(
+                                filepath.Dir(cfg.Logging.ErrorLog),
+                                "php-error.log",
+                        )
+                }
+
+                if err := phpManager.Start(
+                        cfg.PHP.CGIPath,
+                        cfg.PHP.ListenAddress,
+                        logPath,
+                ); err != nil {
+                        e.lastError = fmt.Sprintf("PHP startup failed: %v", err)
+                        return e.statusLocked()
+                }
+        }
+
+        address := net.JoinHostPort(
+                cfg.Server.Address,
+                fmt.Sprint(cfg.Server.Port),
+        )
+
+        listener, err := net.Listen("tcp", address)
+        if err != nil {
+                if phpManager != nil {
+                        _ = phpManager.Stop()
+                }
+
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        e.config = cfg
+        e.php = phpManager
+
+        server := &http.Server{
+                Handler:           newEngineHandler(cfg, phpManager),
+                ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+        }
+
+        e.server = server
+        e.listener = listener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                serveErr := server.Serve(listener)
+
+                e.mu.Lock()
+
+                if e.server == server {
+                        e.running = false
+                        e.server = nil
+                        e.listener = nil
+
+                        php := e.php
+                        e.php = nil
+
+                        if serveErr != nil && serveErr != http.ErrServerClosed {
+                                e.lastError = serveErr.Error()
+                        }
+
+                        e.mu.Unlock()
+
+                        if serveErr != http.ErrServerClosed && php != nil {
+                                _ = php.Stop()
+                        }
+                        return
+                }
+
+                e.mu.Unlock()
+        }()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.mu.Lock()
+
+        server := e.server
+        php := e.php
+
+        if server == nil {
+                e.running = false
+                e.php = nil
+                status := e.statusLocked()
+                e.mu.Unlock()
+
+                if php != nil {
+                        if err := php.Stop(); err != nil {
+                                status.Error = err.Error()
+                        }
+                }
+
+                return status
+        }
+
+        e.mu.Unlock()
+
+        ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+        shutdownErr := server.Shutdown(ctx)
+        cancel()
+
+        if shutdownErr != nil {
+                _ = server.Close()
+        }
+
+        e.mu.Lock()
+
+        if e.server == server {
+                e.running = false
+                e.server = nil
+                e.listener = nil
+        }
+
+        if e.php == php {
+                e.php = nil
+        }
+
+        if shutdownErr != nil {
+                e.lastError = fmt.Sprintf("Shutdown failed: %v", shutdownErr)
+        } else {
+                e.lastError = ""
+        }
+
+        status := e.statusLocked()
+        e.mu.Unlock()
+
+        if php != nil {
+                if err := php.Stop(); err != nil {
+                        status.Error = fmt.Sprintf("PHP shutdown failed: %v", err)
+                }
+        }
+
+        return status
+}
+
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        address := "127.0.0.1"
+        port := 8080
+        root := ""
+
+        if e.config.Server.Address != "" {
+                address = e.config.Server.Address
+        }
+
+        if e.config.Server.Port > 0 {
+                port = e.config.Server.Port
+        }
+
+        if e.config.Web.DocumentRoot != "" {
+                root = e.config.Web.DocumentRoot
+        }
+
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: address,
+                Port:    port,
+                URL:     fmt.Sprintf("http://%s:%d", address, port),
+                Root:    root,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+func newEngineHandler(cfg EngineConfig, php *PHPProcessManager) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                if r.Method != http.MethodGet &&
+                        r.Method != http.MethodHead &&
+                        r.Method != http.MethodPost {
+
+                        w.Header().Set("Allow", "GET, HEAD, POST")
+                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                root, err := filepath.EvalSymlinks(cfg.Web.DocumentRoot)
+                if err != nil {
+                        http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+                        return
+                }
+
+                cleanURL := path.Clean("/" + r.URL.Path)
+                relativeURL := strings.TrimPrefix(cleanURL, "/")
+                candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+                candidate, err = filepath.Abs(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                candidate, err = filepath.EvalSymlinks(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                info, err := os.Stat(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                if info.IsDir() {
+                        if !strings.HasSuffix(r.URL.Path, "/") {
+                                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                                return
+                        }
+
+                        found := false
+
+                        for _, name := range cfg.Web.DefaultDocuments {
+                                if name == "" || filepath.Base(name) != name {
+                                        continue
+                                }
+
+                                indexPath := filepath.Join(candidate, name)
+                                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                                        continue
+                                }
+
+                                indexInfo, statErr := os.Stat(resolvedIndex)
+                                if statErr != nil || indexInfo.IsDir() {
+                                        continue
+                                }
+
+                                candidate = resolvedIndex
+                                info = indexInfo
+                                found = true
+                                break
+                        }
+
+                        if !found {
+                                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                                return
+                        }
+                }
+
+                if strings.EqualFold(filepath.Ext(candidate), ".php") {
+                        if !cfg.PHP.Enabled || php == nil || !php.IsRunning() {
+                                http.Error(w, "PHP FastCGI is unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        if err := php.Execute(
+                                w,
+                                r,
+                                candidate,
+                                root,
+                                "NovaHost Web Engine",
+                        ); err != nil {
+                                http.Error(
+                                        w,
+                                        "PHP execution failed: "+err.Error(),
+                                        http.StatusBadGateway,
+                                )
+                        }
+                        return
+                }
+
+                if r.Method == http.MethodPost {
+                        w.Header().Set("Allow", "GET, HEAD")
+                        http.Error(w, "Method not allowed for static files", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                file, err := os.Open(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+                defer file.Close()
+
+                if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+                        w.Header().Set("Content-Type", contentType)
+                }
+
+                http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+        })
+}
+
+
+========== D:\NovaHost\backup\config-manager-20261129-024516\engine.go ==========
+package main
+
+import (
+        "context"
+        "fmt"
+        "mime"
+        "net"
+        "net/http"
+        "os"
+        "path"
+        "path/filepath"
+        "strings"
+        "sync"
+        "time"
+)
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        mu        sync.Mutex
+        server    *http.Server
+        listener  net.Listener
+        php       *PHPProcessManager
+        running   bool
+        startedAt time.Time
+        lastError string
+        config    EngineConfig
+}
+
+func (e *EngineService) Start() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        cfg, _, err := loadEngineConfig()
+        if err != nil {
+                e.lastError = err.Error()
+                return e.statusLocked()
+        }
+
+        var phpManager *PHPProcessManager
+
+        if cfg.PHP.Enabled {
+                host, _, splitErr := net.SplitHostPort(cfg.PHP.ListenAddress)
+                if splitErr != nil {
+                        e.lastError = fmt.Sprintf("Invalid PHP FastCGI address: %v", splitErr)
+                        return e.statusLocked()
+                }
+
+                ip := net.ParseIP(host)
+                if ip == nil || !ip.IsLoopback() {
+                        e.lastError = "PHP FastCGI must listen on a loopback IP address"
+                        return e.statusLocked()
+                }
+
+                phpManager = &PHPProcessManager{}
+
+                logPath := ""
+                if cfg.Logging.ErrorLog != "" {
+                        logPath = filepath.Join(
+                                filepath.Dir(cfg.Logging.ErrorLog),
+                                "php-error.log",
+                        )
+                }
+
+                if err := phpManager.Start(
+                        cfg.PHP.CGIPath,
+                        cfg.PHP.ListenAddress,
+                        logPath,
+                ); err != nil {
+                        e.lastError = fmt.Sprintf("PHP startup failed: %v", err)
+                        return e.statusLocked()
+                }
+        }
+
+        address := net.JoinHostPort(
+                cfg.Server.Address,
+                fmt.Sprint(cfg.Server.Port),
+        )
+
+        listener, err := net.Listen("tcp", address)
+        if err != nil {
+                if phpManager != nil {
+                        _ = phpManager.Stop()
+                }
+
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        e.config = cfg
+        e.php = phpManager
+
+        server := &http.Server{
+                Handler:           newEngineHandler(cfg, phpManager),
+                ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+        }
+
+        e.server = server
+        e.listener = listener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                serveErr := server.Serve(listener)
+
+                e.mu.Lock()
+
+                if e.server == server {
+                        e.running = false
+                        e.server = nil
+                        e.listener = nil
+
+                        php := e.php
+                        e.php = nil
+
+                        if serveErr != nil && serveErr != http.ErrServerClosed {
+                                e.lastError = serveErr.Error()
+                        }
+
+                        e.mu.Unlock()
+
+                        if serveErr != http.ErrServerClosed && php != nil {
+                                _ = php.Stop()
+                        }
+                        return
+                }
+
+                e.mu.Unlock()
+        }()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.mu.Lock()
+
+        server := e.server
+        php := e.php
+
+        if server == nil {
+                e.running = false
+                e.php = nil
+                status := e.statusLocked()
+                e.mu.Unlock()
+
+                if php != nil {
+                        if err := php.Stop(); err != nil {
+                                status.Error = err.Error()
+                        }
+                }
+
+                return status
+        }
+
+        e.mu.Unlock()
+
+        ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+        shutdownErr := server.Shutdown(ctx)
+        cancel()
+
+        if shutdownErr != nil {
+                _ = server.Close()
+        }
+
+        e.mu.Lock()
+
+        if e.server == server {
+                e.running = false
+                e.server = nil
+                e.listener = nil
+        }
+
+        if e.php == php {
+                e.php = nil
+        }
+
+        if shutdownErr != nil {
+                e.lastError = fmt.Sprintf("Shutdown failed: %v", shutdownErr)
+        } else {
+                e.lastError = ""
+        }
+
+        status := e.statusLocked()
+        e.mu.Unlock()
+
+        if php != nil {
+                if err := php.Stop(); err != nil {
+                        status.Error = fmt.Sprintf("PHP shutdown failed: %v", err)
+                }
+        }
+
+        return status
+}
+
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        address := "127.0.0.1"
+        port := 8080
+        root := ""
+
+        if e.config.Server.Address != "" {
+                address = e.config.Server.Address
+        }
+
+        if e.config.Server.Port > 0 {
+                port = e.config.Server.Port
+        }
+
+        if e.config.Web.DocumentRoot != "" {
+                root = e.config.Web.DocumentRoot
+        }
+
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: address,
+                Port:    port,
+                URL:     fmt.Sprintf("http://%s:%d", address, port),
+                Root:    root,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+func newEngineHandler(cfg EngineConfig, php *PHPProcessManager) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                if r.Method != http.MethodGet &&
+                        r.Method != http.MethodHead &&
+                        r.Method != http.MethodPost {
+
+                        w.Header().Set("Allow", "GET, HEAD, POST")
+                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                root, err := filepath.EvalSymlinks(cfg.Web.DocumentRoot)
+                if err != nil {
+                        http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+                        return
+                }
+
+                cleanURL := path.Clean("/" + r.URL.Path)
+                relativeURL := strings.TrimPrefix(cleanURL, "/")
+                candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+                candidate, err = filepath.Abs(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                candidate, err = filepath.EvalSymlinks(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                info, err := os.Stat(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                if info.IsDir() {
+                        if !strings.HasSuffix(r.URL.Path, "/") {
+                                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                                return
+                        }
+
+                        found := false
+
+                        for _, name := range cfg.Web.DefaultDocuments {
+                                if name == "" || filepath.Base(name) != name {
+                                        continue
+                                }
+
+                                indexPath := filepath.Join(candidate, name)
+                                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                                        continue
+                                }
+
+                                indexInfo, statErr := os.Stat(resolvedIndex)
+                                if statErr != nil || indexInfo.IsDir() {
+                                        continue
+                                }
+
+                                candidate = resolvedIndex
+                                info = indexInfo
+                                found = true
+                                break
+                        }
+
+                        if !found {
+                                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                                return
+                        }
+                }
+
+                if strings.EqualFold(filepath.Ext(candidate), ".php") {
+                        if !cfg.PHP.Enabled || php == nil || !php.IsRunning() {
+                                http.Error(w, "PHP FastCGI is unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        if err := php.Execute(
+                                w,
+                                r,
+                                candidate,
+                                root,
+                                "NovaHost Web Engine",
+                        ); err != nil {
+                                http.Error(
+                                        w,
+                                        "PHP execution failed: "+err.Error(),
+                                        http.StatusBadGateway,
+                                )
+                        }
+                        return
+                }
+
+                if r.Method == http.MethodPost {
+                        w.Header().Set("Allow", "GET, HEAD")
+                        http.Error(w, "Method not allowed for static files", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                file, err := os.Open(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+                defer file.Close()
+
+                if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+                        w.Header().Set("Content-Type", contentType)
+                }
+
+                http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+        })
+}
+
+
+========== D:\NovaHost\backup\Engine_Config_20261126_225801\engine.go ==========
+package main
+
+import (
+        "context"
+        "fmt"
+        "net"
+        "net/http"
+        "os"
+        "sync"
+        "time"
+)
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        mu        sync.Mutex
+        server    *http.Server
+        listener  net.Listener
+        running   bool
+        startedAt time.Time
+        lastError string
+}
+
+const (
+        engineAddress = "127.0.0.1"
+        enginePort    = 8080
+        engineRoot    = `D:\NovaHost\home\public`
+)
+
+func (e *EngineService) Start() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        info, err := os.Stat(engineRoot)
+        if err != nil {
+                e.lastError = fmt.Sprintf("Web root not found: %v", err)
+                return e.statusLocked()
+        }
+        if !info.IsDir() {
+                e.lastError = "Web root is not a directory"
+                return e.statusLocked()
+        }
+
+        address := net.JoinHostPort(engineAddress, fmt.Sprint(enginePort))
+        listener, err := net.Listen("tcp", address)
+        if err != nil {
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        server := &http.Server{
+                Handler:           http.FileServer(http.Dir(engineRoot)),
+                ReadHeaderTimeout: 10 * time.Second,
+        }
+
+        e.server = server
+        e.listener = listener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                err := server.Serve(listener)
+
+                e.mu.Lock()
+                defer e.mu.Unlock()
+
+                if e.server == server {
+                        e.running = false
+                        e.server = nil
+                        e.listener = nil
+
+                        if err != nil && err != http.ErrServerClosed {
+                                e.lastError = err.Error()
+                        }
+                }
+        }()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.mu.Lock()
+        server := e.server
+
+        if server == nil {
+                e.running = false
+                status := e.statusLocked()
+                e.mu.Unlock()
+                return status
+        }
+
+        e.mu.Unlock()
+
+        ctx, cancel := contextWithTimeout(5 * time.Second)
+        defer cancel()
+
+        err := server.Shutdown(ctx)
+
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.server == server {
+                e.running = false
+                e.server = nil
+                e.listener = nil
+        }
+
+        if err != nil {
+                e.lastError = fmt.Sprintf("Shutdown failed: %v", err)
+        } else {
+                e.lastError = ""
+        }
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: engineAddress,
+                Port:    enginePort,
+                URL:     fmt.Sprintf("http://%s:%d", engineAddress, enginePort),
+                Root:    engineRoot,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+func contextWithTimeout(timeout time.Duration) (context.Context, context.CancelFunc) {
+        return context.WithTimeout(context.Background(), timeout)
+}
+
+
+========== D:\NovaHost\backup\Engine_FastCGI_20261126_231203\engine.go ==========
+package main
+
+import (
+    "context"
+    "fmt"
+    "mime"
+    "net"
+    "net/http"
+    "os"
+    "path"
+    "path/filepath"
+    "strings"
+    "sync"
+    "time"
+)
+
+type EngineStatus struct {
+    Running bool   `json:"running"`
+    Address string `json:"address"`
+    Port    int    `json:"port"`
+    URL     string `json:"url"`
+    Root    string `json:"root"`
+    PID     int    `json:"pid"`
+    Uptime  int64  `json:"uptime"`
+    Error   string `json:"error"`
+}
+
+type EngineService struct {
+    mu        sync.Mutex
+    server    *http.Server
+    listener  net.Listener
+    running   bool
+    startedAt time.Time
+    lastError string
+    config    EngineConfig
+}
+
+func (e *EngineService) Start() EngineStatus {
+    e.mu.Lock()
+    defer e.mu.Unlock()
+
+    if e.running {
+        return e.statusLocked()
+    }
+
+    cfg, _, err := loadEngineConfig()
+    if err != nil {
+        e.lastError = err.Error()
+        return e.statusLocked()
+    }
+
+    address := net.JoinHostPort(
+        cfg.Server.Address,
+        fmt.Sprint(cfg.Server.Port),
+    )
+
+    listener, err := net.Listen("tcp", address)
+    if err != nil {
+        e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+        return e.statusLocked()
+    }
+
+    e.config = cfg
+
+    server := &http.Server{
+        Handler:           newEngineHandler(cfg),
+        ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+    }
+
+    e.server = server
+    e.listener = listener
+    e.running = true
+    e.startedAt = time.Now()
+    e.lastError = ""
+
+    go func() {
+        serveErr := server.Serve(listener)
+
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.server == server {
+            e.running = false
+            e.server = nil
+            e.listener = nil
+
+            if serveErr != nil && serveErr != http.ErrServerClosed {
+                e.lastError = serveErr.Error()
+            }
+        }
+    }()
+
+    return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+    e.mu.Lock()
+    server := e.server
+
+    if server == nil {
+        e.running = false
+        status := e.statusLocked()
+        e.mu.Unlock()
+        return status
+    }
+
+    e.mu.Unlock()
+
+    ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+    defer cancel()
+
+    err := server.Shutdown(ctx)
+
+    e.mu.Lock()
+    defer e.mu.Unlock()
+
+    if e.server == server {
+        e.running = false
+        e.server = nil
+        e.listener = nil
+    }
+
+    if err != nil {
+        e.lastError = fmt.Sprintf("Shutdown failed: %v", err)
+    } else {
+        e.lastError = ""
+    }
+
+    return e.statusLocked()
+}
+
+func (e *EngineService) Status() EngineStatus {
+    e.mu.Lock()
+    defer e.mu.Unlock()
+
+    return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+    address := "127.0.0.1"
+    port := 8080
+    root := ""
+
+    if e.config.Server.Address != "" {
+        address = e.config.Server.Address
+    }
+
+    if e.config.Server.Port > 0 {
+        port = e.config.Server.Port
+    }
+
+    if e.config.Web.DocumentRoot != "" {
+        root = e.config.Web.DocumentRoot
+    }
+
+    var uptime int64
+    if e.running && !e.startedAt.IsZero() {
+        uptime = int64(time.Since(e.startedAt).Seconds())
+    }
+
+    return EngineStatus{
+        Running: e.running,
+        Address: address,
+        Port:    port,
+        URL:     fmt.Sprintf("http://%s:%d", address, port),
+        Root:    root,
+        PID:     os.Getpid(),
+        Uptime:  uptime,
+        Error:   e.lastError,
+    }
+}
+
+func newEngineHandler(cfg EngineConfig) http.Handler {
+    return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+        if r.Method != http.MethodGet && r.Method != http.MethodHead {
+            w.Header().Set("Allow", "GET, HEAD")
+            http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+            return
+        }
+
+        root, err := filepath.EvalSymlinks(cfg.Web.DocumentRoot)
+        if err != nil {
+            http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+            return
+        }
+
+        cleanURL := path.Clean("/" + r.URL.Path)
+        relativeURL := strings.TrimPrefix(cleanURL, "/")
+        candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+        candidate, err = filepath.Abs(candidate)
+        if err != nil || !isInsideRoot(root, candidate) {
+            http.NotFound(w, r)
+            return
+        }
+
+        candidate, err = filepath.EvalSymlinks(candidate)
+        if err != nil || !isInsideRoot(root, candidate) {
+            http.NotFound(w, r)
+            return
+        }
+
+        info, err := os.Stat(candidate)
+        if err != nil {
+            http.NotFound(w, r)
+            return
+        }
+
+        if info.IsDir() {
+            if !strings.HasSuffix(r.URL.Path, "/") {
+                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                return
+            }
+
+            found := false
+
+            for _, name := range cfg.Web.DefaultDocuments {
+                if name == "" || filepath.Base(name) != name {
+                    continue
+                }
+
+                indexPath := filepath.Join(candidate, name)
+                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                    continue
+                }
+
+                indexInfo, statErr := os.Stat(resolvedIndex)
+                if statErr != nil || indexInfo.IsDir() {
+                    continue
+                }
+
+                candidate = resolvedIndex
+                info = indexInfo
+                found = true
+                break
+            }
+
+            if !found {
+                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                return
+            }
+        }
+
+        if strings.EqualFold(filepath.Ext(candidate), ".php") {
+            http.Error(w, "PHP FastCGI is not connected yet", http.StatusServiceUnavailable)
+            return
+        }
+
+        file, err := os.Open(candidate)
+        if err != nil {
+            http.NotFound(w, r)
+            return
+        }
+        defer file.Close()
+
+        if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+            w.Header().Set("Content-Type", contentType)
+        }
+
+        http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+    })
+}
+
+========== D:\NovaHost\backup\VirtualHosts_Before_Routing_20261201_003143\engine.go ==========
+package main
+
+import (
+        "context"
+        "crypto/tls"
+        "fmt"
+        "mime"
+        "net"
+        "net/http"
+        "os"
+        "path"
+        "path/filepath"
+        "strings"
+        "sync"
+        "time"
+)
+
+type EngineStatus struct {
+        Running bool   `json:"running"`
+        Address string `json:"address"`
+        Port    int    `json:"port"`
+        URL     string `json:"url"`
+        Root    string `json:"root"`
+        PID     int    `json:"pid"`
+        Uptime  int64  `json:"uptime"`
+        Error   string `json:"error"`
+}
+
+type EngineService struct {
+        opMu          sync.Mutex
+        mu            sync.Mutex
+        server        *http.Server
+        listener      net.Listener
+        httpsServer   *http.Server
+        httpsListener net.Listener
+        php           *PHPProcessManager
+        running       bool
+        startedAt     time.Time
+        lastError     string
+        config        EngineConfig
+}
+
+func (e *EngineService) Start() EngineStatus {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        if e.running {
+                return e.statusLocked()
+        }
+
+        cfg, root, err := loadEngineConfig()
+        if err != nil {
+                e.lastError = err.Error()
+                return e.statusLocked()
+        }
+
+        sslCfg, err := loadSSLConfig(root, cfg.Server.Port)
+        if err != nil {
+                e.lastError = fmt.Sprintf("SSL configuration failed: %v", err)
+                return e.statusLocked()
+        }
+
+        address := net.JoinHostPort(
+                cfg.Server.Address,
+                fmt.Sprint(cfg.Server.Port),
+        )
+
+        httpListener, err := net.Listen("tcp", address)
+        if err != nil {
+                e.lastError = fmt.Sprintf("Cannot listen on %s: %v", address, err)
+                return e.statusLocked()
+        }
+
+        var httpsListener net.Listener
+
+        if sslCfg.Enabled {
+                httpsAddress := net.JoinHostPort(
+                        sslCfg.ListenAddress,
+                        fmt.Sprint(sslCfg.ListenPort),
+                )
+
+                httpsListener, err = net.Listen("tcp", httpsAddress)
+                if err != nil {
+                        _ = httpListener.Close()
+                        e.lastError = fmt.Sprintf("Cannot listen on HTTPS address %s: %v", httpsAddress, err)
+                        return e.statusLocked()
+                }
+        }
+
+        closeListeners := func() {
+                _ = httpListener.Close()
+                if httpsListener != nil {
+                        _ = httpsListener.Close()
+                }
+        }
+
+        var phpManager *PHPProcessManager
+
+        if cfg.PHP.Enabled {
+                host, _, splitErr := net.SplitHostPort(cfg.PHP.ListenAddress)
+                if splitErr != nil {
+                        closeListeners()
+                        e.lastError = fmt.Sprintf("Invalid PHP FastCGI address: %v", splitErr)
+                        return e.statusLocked()
+                }
+
+                ip := net.ParseIP(host)
+                if ip == nil || !ip.IsLoopback() {
+                        closeListeners()
+                        e.lastError = "PHP FastCGI must listen on a loopback IP address"
+                        return e.statusLocked()
+                }
+
+                phpManager = &PHPProcessManager{}
+
+                logPath := ""
+                if cfg.Logging.ErrorLog != "" {
+                        logPath = filepath.Join(
+                                filepath.Dir(cfg.Logging.ErrorLog),
+                                "php-error.log",
+                        )
+                }
+
+                if err := phpManager.Start(
+                        cfg.PHP.CGIPath,
+                        cfg.PHP.ListenAddress,
+                        logPath,
+                ); err != nil {
+                        _ = phpManager.Stop()
+                        closeListeners()
+                        e.lastError = fmt.Sprintf("PHP startup failed: %v", err)
+                        return e.statusLocked()
+                }
+        }
+
+        handler := newEngineHandler(cfg, phpManager)
+
+        server := &http.Server{
+                Handler:           handler,
+                ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+        }
+
+        var httpsServer *http.Server
+
+        if sslCfg.Enabled {
+                httpsServer = &http.Server{
+                        Handler:           handler,
+                        ReadHeaderTimeout: engineReadHeaderTimeout(cfg),
+                }
+        }
+
+        e.config = cfg
+        e.php = phpManager
+        e.server = server
+        e.listener = httpListener
+        e.httpsServer = httpsServer
+        e.httpsListener = httpsListener
+        e.running = true
+        e.startedAt = time.Now()
+        e.lastError = ""
+
+        go func() {
+                serveErr := server.Serve(httpListener)
+                if serveErr != nil && serveErr != http.ErrServerClosed {
+                        e.handleServeError(server, "HTTP", serveErr)
+                }
+        }()
+
+        if httpsServer != nil {
+                tlsListener := tls.NewListener(httpsListener, sslCfg.tlsConfig())
+
+                go func() {
+                        serveErr := httpsServer.Serve(tlsListener)
+                        if serveErr != nil && serveErr != http.ErrServerClosed {
+                                e.handleServeError(httpsServer, "HTTPS", serveErr)
+                        }
+                }()
+        }
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) Stop() EngineStatus {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        return e.stopServers("", nil)
+}
+
+func (e *EngineService) handleServeError(
+        server *http.Server,
+        protocol string,
+        serveErr error,
+) {
+        e.opMu.Lock()
+        defer e.opMu.Unlock()
+
+        e.mu.Lock()
+        active := e.server == server || e.httpsServer == server
+        e.mu.Unlock()
+
+        if !active {
+                return
+        }
+
+        e.stopServers(protocol, serveErr)
+}
+
+func (e *EngineService) stopServers(
+        protocol string,
+        serveErr error,
+) EngineStatus {
+        e.mu.Lock()
+
+        httpServer := e.server
+        httpsServer := e.httpsServer
+        httpListener := e.listener
+        httpsListener := e.httpsListener
+        php := e.php
+
+        hadRuntime := httpServer != nil ||
+                httpsServer != nil ||
+                httpListener != nil ||
+                httpsListener != nil ||
+                php != nil
+
+        e.server = nil
+        e.listener = nil
+        e.httpsServer = nil
+        e.httpsListener = nil
+        e.php = nil
+        e.running = false
+
+        e.mu.Unlock()
+
+        ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+
+        var shutdownErrors []string
+
+        servers := []*http.Server{httpServer, httpsServer}
+
+        for _, server := range servers {
+                if server == nil {
+                        continue
+                }
+
+                if err := server.Shutdown(ctx); err != nil {
+                        _ = server.Close()
+                        shutdownErrors = append(shutdownErrors, err.Error())
+                }
+        }
+
+        cancel()
+
+        if httpServer == nil && httpListener != nil {
+                _ = httpListener.Close()
+        }
+
+        if httpsServer == nil && httpsListener != nil {
+                _ = httpsListener.Close()
+        }
+
+        var phpErr error
+        if php != nil {
+                phpErr = php.Stop()
+        }
+
+        var messages []string
+
+        if serveErr != nil {
+                messages = append(
+                        messages,
+                        fmt.Sprintf("%s server stopped unexpectedly: %v", protocol, serveErr),
+                )
+        }
+
+        messages = append(messages, shutdownErrors...)
+
+        if phpErr != nil {
+                messages = append(
+                        messages,
+                        fmt.Sprintf("PHP shutdown failed: %v", phpErr),
+                )
+        }
+
+        e.mu.Lock()
+
+        if len(messages) > 0 {
+                e.lastError = strings.Join(messages, "; ")
+        } else if hadRuntime {
+                e.lastError = ""
+        }
+
+        status := e.statusLocked()
+
+        e.mu.Unlock()
+
+        return status
+}
+func (e *EngineService) Status() EngineStatus {
+        e.mu.Lock()
+        defer e.mu.Unlock()
+
+        return e.statusLocked()
+}
+
+func (e *EngineService) statusLocked() EngineStatus {
+        address := "127.0.0.1"
+        port := 8080
+        root := ""
+
+        if e.config.Server.Address != "" {
+                address = e.config.Server.Address
+        }
+
+        if e.config.Server.Port > 0 {
+                port = e.config.Server.Port
+        }
+
+        if e.config.Web.DocumentRoot != "" {
+                root = e.config.Web.DocumentRoot
+        }
+
+        var uptime int64
+        if e.running && !e.startedAt.IsZero() {
+                uptime = int64(time.Since(e.startedAt).Seconds())
+        }
+
+        return EngineStatus{
+                Running: e.running,
+                Address: address,
+                Port:    port,
+                URL:     fmt.Sprintf("http://%s:%d", address, port),
+                Root:    root,
+                PID:     os.Getpid(),
+                Uptime:  uptime,
+                Error:   e.lastError,
+        }
+}
+
+func newEngineHandler(cfg EngineConfig, php *PHPProcessManager) http.Handler {
+        return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+                if r.Method != http.MethodGet &&
+                        r.Method != http.MethodHead &&
+                        r.Method != http.MethodPost {
+
+                        w.Header().Set("Allow", "GET, HEAD, POST")
+                        http.Error(w, "Method not allowed", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                root, err := filepath.EvalSymlinks(cfg.Web.DocumentRoot)
+                if err != nil {
+                        http.Error(w, "Web root unavailable", http.StatusInternalServerError)
+                        return
+                }
+
+                cleanURL := path.Clean("/" + r.URL.Path)
+                relativeURL := strings.TrimPrefix(cleanURL, "/")
+                candidate := filepath.Join(root, filepath.FromSlash(relativeURL))
+
+                candidate, err = filepath.Abs(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                candidate, err = filepath.EvalSymlinks(candidate)
+                if err != nil || !isInsideRoot(root, candidate) {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                info, err := os.Stat(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+
+                if info.IsDir() {
+                        if !strings.HasSuffix(r.URL.Path, "/") {
+                                http.Redirect(w, r, r.URL.Path+"/", http.StatusPermanentRedirect)
+                                return
+                        }
+
+                        found := false
+
+                        for _, name := range cfg.Web.DefaultDocuments {
+                                if name == "" || filepath.Base(name) != name {
+                                        continue
+                                }
+
+                                indexPath := filepath.Join(candidate, name)
+                                resolvedIndex, resolveErr := filepath.EvalSymlinks(indexPath)
+
+                                if resolveErr != nil || !isInsideRoot(root, resolvedIndex) {
+                                        continue
+                                }
+
+                                indexInfo, statErr := os.Stat(resolvedIndex)
+                                if statErr != nil || indexInfo.IsDir() {
+                                        continue
+                                }
+
+                                candidate = resolvedIndex
+                                info = indexInfo
+                                found = true
+                                break
+                        }
+
+                        if !found {
+                                http.Error(w, "Directory listing is disabled", http.StatusForbidden)
+                                return
+                        }
+                }
+
+                if strings.EqualFold(filepath.Ext(candidate), ".php") {
+                        if !cfg.PHP.Enabled || php == nil || !php.IsRunning() {
+                                http.Error(w, "PHP FastCGI is unavailable", http.StatusServiceUnavailable)
+                                return
+                        }
+
+                        if err := php.Execute(
+                                w,
+                                r,
+                                candidate,
+                                root,
+                                "NovaHost Web Engine",
+                        ); err != nil {
+                                http.Error(
+                                        w,
+                                        "PHP execution failed: "+err.Error(),
+                                        http.StatusBadGateway,
+                                )
+                        }
+                        return
+                }
+
+                if r.Method == http.MethodPost {
+                        w.Header().Set("Allow", "GET, HEAD")
+                        http.Error(w, "Method not allowed for static files", http.StatusMethodNotAllowed)
+                        return
+                }
+
+                file, err := os.Open(candidate)
+                if err != nil {
+                        http.NotFound(w, r)
+                        return
+                }
+                defer file.Close()
+
+                if contentType := mime.TypeByExtension(filepath.Ext(candidate)); contentType != "" {
+                        w.Header().Set("Content-Type", contentType)
+                }
+
+                http.ServeContent(w, r, filepath.Base(candidate), info.ModTime(), file)
+        })
+}
